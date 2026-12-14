@@ -239,23 +239,22 @@ void cetakSebaran(int a, int b, int c, int d, int e) {
 
 // TODO 1: jumlahkan nilai_akhir[0] sampai nilai_akhir[jumlah - 1], kembalikan rata-ratanya.
 double rerataKelas(const double nilai_akhir[], int jumlah) {
-
     double total = 0;
     for (int i = 0; i < jumlah; i++) {
         total += nilai_akhir[i];
     }
-    return 0;
+    return total / jumlah;
 }
 
 // TODO 2: hitung berapa kotak yang nilainya >= 60.
 int hitungLulus(const double nilai_akhir[], int jumlah) {
-     int lulus = 0;
+    int lulus = 0;
     for (int i = 0; i < jumlah; i++) {
         if (nilai_akhir[i] >= 60) {
             lulus++;
         }
     }
-    return 0;
+    return lulus;
 }
 
 // TODO 3: kembalikan indeks nilai tertinggi di antara kotak mulai sampai jumlah - 1
@@ -267,7 +266,7 @@ int indeksTertinggi(const double nilai_akhir[], int mulai, int jumlah) {
             tertinggi = i;
         }
     }
-    return mulai;
+    return tertinggi;
 }
 
 void tukarAngka(double& a, double& b) {
@@ -282,9 +281,8 @@ void tukarTeks(string& a, string& b) {
     b = sementara;
 }
 
-// TODO 4: selection sort menurun (pola urutkanMenurun di urutkan.cpp). Ingat: ada EMPAT larik
-// sejajar yang harus ditukar bersama (nilai_akhir dengan tukarAngka; nama, npm, huruf dengan
-// tukarTeks).
+// TODO 4: selection sort menurun. Kotak terpilih digeser ke posisi i lewat pertukaran bertetangga,
+// sehingga kotak yang bernilai sama tetap berurutan sesuai urutan baca. Keempat larik ikut ditukar.
 void urutkanMenurun(string nama[], string npm[], double nilai_akhir[], string huruf[], int jumlah) {
     for (int i = 0; i < jumlah - 1; i++) {
         int t = indeksTertinggi(nilai_akhir, i, jumlah);
@@ -312,7 +310,7 @@ void cetakPeringkat(const string nama[], const string npm[], const double nilai_
 // TODO 6: untuk setiap kotak, panggil perbaruiPenghitung(huruf[i][0], a, b, c, d, e)
 // supaya lima penghitung milik main bertambah.
 void hitungSebaran(const string huruf[], int jumlah, int& a, int& b, int& c, int& d, int& e) {
-      for (int i = 0; i < jumlah; i++) {
+    for (int i = 0; i < jumlah; i++) {
         perbaruiPenghitung(huruf[i][0], a, b, c, d, e);
     }
 }

@@ -314,3 +314,4 @@ void hitungSebaran(const string huruf[], int jumlah, int& a, int& b, int& c, int
         perbaruiPenghitung(huruf[i][0], a, b, c, d, e);
     }
 }
+// Diperbarui via git dari komputer

@@ -22,7 +22,7 @@ struct Mahasiswa {
     string huruf;
 };
 
-// Fungsi  v0.8
+// Fungsi lama (dipakai apa adanya dari v0.8)
 int bacaJumlah();
 string bacaNama();
 double bacaKomponen(string label);
@@ -79,7 +79,7 @@ int main() {
     return 0;
 }
 
-// ---------- Fungsi ----------
+// ---------- Fungsi lama ----------
 
 int bacaJumlah() {
     int jumlah = 0;
